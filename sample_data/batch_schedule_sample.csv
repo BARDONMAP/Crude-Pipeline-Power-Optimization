@@ -1,0 +1,5 @@
+batch_id,crude_grade,batch_volume_bbls,api_gravity,viscosity_cst,density_lbs_per_gal,current_milepost_start,current_milepost_end,injection_timestamp,estimated_delivery_timestamp,actual_delivery_timestamp,delivery_deadline,priority_level,batch_status
+BATCH-WCS-004,WCS,53530.30,20.50,180.000,7.650,210.00,275.00,2026-02-05 12:00:00,2026-02-08 00:00:00,,2026-02-08 12:00:00,2,IN_TRANSIT
+BATCH-BAKKEN-003,BAKKEN,58838.70,42.00,8.800,6.950,140.00,205.00,2026-02-04 00:00:00,2026-02-06 12:00:00,,2026-02-07 00:00:00,2,IN_TRANSIT
+BATCH-BRENT-002,BRENT,59837.45,38.30,13.200,7.150,70.00,135.00,2026-02-02 12:00:00,2026-02-05 00:00:00,,2026-02-05 12:00:00,1,IN_TRANSIT
+BATCH-WTI-001,WTI,63787.39,39.60,11.500,7.080,0.00,65.00,2026-02-01 00:00:00,2026-02-03 12:00:00,,2026-02-04 00:00:00,1,IN_TRANSIT

@@ -1,0 +1,15 @@
+asset_id,asset_type,asset_name,segment_start_milepost,segment_end_milepost,segment_length_miles,elevation_start_ft,elevation_end_ft,max_elevation_ft,diameter_inches,wall_thickness_inches,pipe_material,specification_year,maop_psig,safe_operating_pressure_psig,min_backpressure_psig,max_flow_capacity_bpd,total_installed_hp,number_of_pumps,pump_type,rated_flow_bpd,power_consumption_kw_per_pump,efficiency_curve_a,efficiency_curve_b,dra_injection_capable,max_dra_injection_rate_ppm,in_service_date,last_inspection_date
+DRA-001,INJECTION_POINT,DRA Injection - PS-1,75.00,75.00,,,,,,,,,0,0,0,,,,,,,,,True,200.00,2018-03-15,2025-02-01
+DRA-002,INJECTION_POINT,DRA Injection - PS-2,150.00,150.00,,,,,,,,,0,0,0,,,,,,,,,True,200.00,2018-03-15,2024-12-10
+DRA-003,INJECTION_POINT,DRA Injection - PS-3,225.00,225.00,,,,,,,,,0,0,0,,,,,,,,,True,200.00,2020-06-01,2025-01-05
+DRA-004,INJECTION_POINT,DRA Injection - PS-4,290.00,290.00,,,,,,,,,0,0,0,,,,,,,,,True,150.00,2018-03-15,2024-09-30
+PS-001,PUMP_STATION,Pump Station 1 - Origin Booster,75.00,75.00,,920.00,920.00,,,,,,1400,1120,200,180000.00,6000.0,3.0,CENTRIFUGAL,60000.00,850.00,0.000012,0.000000,True,150.00,2018-03-15,2025-03-10
+PS-002,PUMP_STATION,Pump Station 2 - Elevation Booster,150.00,150.00,,1580.00,1580.00,,,,,,1400,1120,350,180000.00,7500.0,3.0,CENTRIFUGAL,60000.00,1050.00,0.000013,0.000000,True,150.00,2018-03-15,2024-12-18
+PS-003,PUMP_STATION,Pump Station 3 - Plateau Station,225.00,225.00,,1620.00,1620.00,,,,,,1500,1200,400,180000.00,7000.0,3.0,CENTRIFUGAL,60000.00,980.00,0.000012,0.000000,True,150.00,2020-06-01,2025-01-25
+PS-004,PUMP_STATION,Pump Station 4 - Terminal Delivery,290.00,290.00,,970.00,970.00,,,,,,1400,1120,250,180000.00,4500.0,2.0,CENTRIFUGAL,60000.00,650.00,0.000011,0.000000,True,100.00,2018-03-15,2024-10-08
+SEG-001,PIPELINE_SEGMENT,Origin Terminal to PS-1,0.00,75.00,75.00,850.00,920.00,980.00,20.00,0.3750,API 5L X65,2018.0,1400,1120,200,180000.00,,,,,,,,,,2018-03-15,2025-01-10
+SEG-002,PIPELINE_SEGMENT,PS-1 to PS-2,75.00,150.00,75.00,920.00,1580.00,1650.00,20.00,0.3750,API 5L X65,2018.0,1400,1120,350,180000.00,,,,,,,,,,2018-03-15,2024-09-22
+SEG-003,PIPELINE_SEGMENT,PS-2 to PS-3 (High Plateau),150.00,225.00,75.00,1580.00,1620.00,1700.00,20.00,0.3750,API 5L X70,2020.0,1500,1200,400,180000.00,,,,,,,,,,2020-06-01,2025-02-14
+SEG-004,PIPELINE_SEGMENT,PS-3 to Destination Terminal,225.00,300.00,75.00,1620.00,950.00,1620.00,20.00,0.3750,API 5L X65,2018.0,1400,1120,250,180000.00,,,,,,,,,,2018-03-15,2024-11-30
+TERM-001,TERMINAL,Origin Terminal - Crude Receipt,0.00,0.00,,850.00,850.00,,,,,,1200,960,150,200000.00,,,,,,,,False,,2018-01-10,2024-08-15
+TERM-002,TERMINAL,Destination Terminal - Crude Delivery,300.00,300.00,,950.00,950.00,,,,,,1200,960,150,200000.00,,,,,,,,False,,2018-01-10,2024-07-22
